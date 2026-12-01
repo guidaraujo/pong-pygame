@@ -2,9 +2,13 @@
 
 Marque cinco pontos para vencer. Jogue contra a CPU ou divida o teclado com outra pessoa. Quando a bola acerta a caixa **?**, quem deu a última rebatida recebe um dos cinco poderes. A bola pode acelerar, sua raquete pode crescer ou a raquete adversária pode encolher, congelar ou ter os comandos invertidos.
 
-## Jogar no Windows
+## Rodar a partir do código-fonte
 
-Com o ambiente instalado, abra **jogar.bat**. Para instalar em outro computador com Python 3.10 ou superior, abra o PowerShell nesta pasta e execute:
+Você precisa do Python 3.10 ou superior. Abra o terminal na pasta do projeto.
+
+### Windows
+
+No PowerShell, execute os comandos abaixo. Depois da instalação, você também pode abrir `jogar.bat` com um clique duplo.
 
 ```powershell
 py -3 -m venv .venv
@@ -12,7 +16,15 @@ py -3 -m venv .venv
 .\jogar.bat
 ```
 
-No Linux ou macOS, crie o ambiente com `python3 -m venv .venv`, instale com `.venv/bin/python -m pip install -r requirements.txt` e execute `.venv/bin/python main.py`.
+### macOS e Linux
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python main.py
+```
+
+Para jogar novamente, execute apenas `.venv/bin/python main.py` na pasta do projeto.
 
 ## Controles
 
