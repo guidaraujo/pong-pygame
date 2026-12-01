@@ -1,4 +1,4 @@
-# Riscplay Pong para Pygame
+# Pong em Pygame
 
 Marque cinco pontos para vencer. Jogue contra a CPU ou divida o teclado com outra pessoa. Quando a bola acerta a caixa **?**, quem deu a última rebatida recebe um dos cinco poderes. A bola pode acelerar, sua raquete pode crescer ou a raquete adversária pode encolher, congelar ou ter os comandos invertidos.
 
@@ -39,4 +39,6 @@ Pressione ↑ ou o botão superior durante o saque ou a disputa para assumir P2 
 
 ## Implementação
 
-`game.py` contém a física e as regras, atualizadas a cada 10 ms. `main.py` cuida dos controles, do áudio e da exibição. A arena e os sprites usam a resolução original de 320 × 180, ampliada três vezes. As duas músicas e os efeitos em `assets/audio` foram sintetizados a partir das notas do projeto Riscplay.
+`game.py` contém a física e as regras, atualizadas a cada 10 ms. `main.py` cuida dos controles, do áudio e da exibição. A arena e os sprites usam a resolução original de 320 × 180, ampliada três vezes.
+
+Esta versão adapta para Pygame o Pong desenvolvido para o console Riscplay. As duas músicas e os efeitos em `assets/audio` foram sintetizados a partir das notas da versão original.

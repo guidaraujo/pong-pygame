@@ -113,7 +113,7 @@ def main():
     pygame.init()
     try:
         screen = pygame.display.set_mode((960, 540))
-        pygame.display.set_caption("Riscplay Pong")
+        pygame.display.set_caption("Pygame Pong")
         audio, view = Audio(), View()
         game = Game(audio.play)
         controller.init()
